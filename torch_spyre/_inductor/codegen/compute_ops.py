@@ -1599,9 +1599,9 @@ def generate_sdsc(
                                         "hbm": {
                                             "isPresent": 1,
                                             **(
-                                                _memorg_extra(i < sdsc_spec.num_inputs,
-                                                    ""
-                                                )                                                              
+                                                _memorg_extra(
+                                                    i < sdsc_spec.num_inputs, ""
+                                                )
                                                 if sdsc_spec.opfunc
                                                 != DEPTHWISE_CONV2D_OP
                                                 or i == 0
